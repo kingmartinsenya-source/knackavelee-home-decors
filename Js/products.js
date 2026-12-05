@@ -9,7 +9,7 @@ const PRODUCTS = [
     { id: 7, name: "Rattan Basket", category: "Living", price: 34, hue: 38, featured: false, description: "Handwoven storage for blankets or toys.", image: "images/Ratten Basket.jpg" },
     { id: 8, name: "Soy Wax Candle", category: "Living", price: 26, hue: 330, featured: true, description: "Fig & cedar scent, 45 hour burn time.", image: "images/Soywax candel.jpg" },
     { id: 9, name: "Cotton Bath Towel", category: "Bath", price: 29, hue: 190, featured: false, description: "600gsm Turkish cotton, quick drying.", image: "images/Cotton bath towel.jpg" },
-    { id: 10, name: "Marble Soap Dish", category: "Bath", price: 19, hue: 260, featured: false, description: "Polished marble with drainage grooves.", image: "images/Marble soap dish.jpg" },
+    { id: 10, name: "Marble Soap Dish", category: "Bath", price: 19, hue: 260, featured: false, description: "Polished marble with drainage grooves.", image: "images/Marble soap Dish.jpg" },
     { id: 11, name: "Bamboo Bath Mat", category: "Bath", price: 38, hue: 90, featured: false, description: "Slatted, water resistant and fold-away.", image: "images/Bamboo Bath mat.jpg" },
     // Each product has its own ID, name, category, price, description and image.
 
